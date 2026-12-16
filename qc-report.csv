@@ -1,0 +1,8 @@
+measure,count
+Resources hoped for (items in the set list),44
+Resources gathered (metadata records ready to load),39
+Image files identified (matched to a record),39
+Image files prepared with thumbnails,37
+Image files actually ingested into Omeka S,37
+Image files actually ingested into CollectionBuilder,fill in after loading
+Items created in Omeka S,37
